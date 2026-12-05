@@ -1,0 +1,16 @@
+name: floodcast
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - requests
+  - pygrib
+  - lightgbm
+  - scikit-learn
+  - pip
+  - pip:
+      - torch
+      - fastapi
+      - uvicorn
